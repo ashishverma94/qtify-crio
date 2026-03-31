@@ -1,8 +1,8 @@
 .hero {
     display: flex;
+    padding: 40px;
     justify-content: space-between;
     align-items: center;
     background: #121212;
     color: white;
-    padding: 40px;
 }

@@ -7,20 +7,22 @@ import Card from "./Card";
 function Carousel({ data, isSongs = false }) {
   return (
     <Swiper
+      spaceBetween={20}
       modules={[Navigation]}
       navigation
-      spaceBetween={20}
       breakpoints={{
         320: { slidesPerView: 2 },
         640: { slidesPerView: 3 },
         768: { slidesPerView: 4 },
         1024: { slidesPerView: 6 },
       }}
-      style={{ width: "100%", padding: "20px 0" }}
+      style={{ width: "100%", padding: "19px 0" }}
     >
       {data.map((item) => (
         <SwiperSlide key={item.id}>
-          <Card item={item} isSongs={isSongs} />
+          <Card 
+          item={item} 
+          isSongs={isSongs} />
         </SwiperSlide>
       ))}
     </Swiper>

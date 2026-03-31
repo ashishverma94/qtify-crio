@@ -11,6 +11,12 @@
     margin-bottom: 18px;
 }
 
+.cardsContainer {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
 .sectionHeader h2 {
     margin: 0;
     font-size: 20px;
@@ -23,8 +29,3 @@
     cursor: pointer;
 }
 
-.cardsContainer {
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
-}

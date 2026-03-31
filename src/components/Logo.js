@@ -1,5 +1,9 @@
 function Logo() {
-  return <img src="/logo.png" alt="logo" />;
+  return <img 
+  src="/logo.png" 
+  alt="logo" 
+    
+  />;
 }
 
 export default Logo;

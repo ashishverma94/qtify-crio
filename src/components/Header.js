@@ -7,7 +7,7 @@ function Header() {
         <div className="header">
             <Logo />
            <input placeholder="Search an album of your choice" />
-            <Button text="Give Feedback" />
+            <Button text="Give Feedback"/>
         </div>
     );
 }

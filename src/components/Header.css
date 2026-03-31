@@ -1,19 +1,17 @@
 .header {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    padding: 15px 30px;
+    justify-content: space-between;
+    padding: 15px 29px;
     background: #34c94b;
-    /* green */
+}
+.header button {
+    border-radius: 20px;
 }
 
 .header input {
     width: 400px;
+    border-radius: 20px;
     padding: 10px;
-    border-radius: 20px;
     border: none;
-}
-
-.header button {
-    border-radius: 20px;
 }
