@@ -1,0 +1,28 @@
+.cardWrapper {
+    width: 160px;
+    color: white;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.cardImage {
+    width: 100%;
+    height: 205px;
+    object-fit: cover;
+    display: block;
+}
+
+.cardChip {
+    padding: 8px;
+    background: white;
+}
+
+.cardTitle {
+    margin-top: 8px;
+    font-size: 14px;
+    color: white;
+}

@@ -1,0 +1,9 @@
+.btn {
+    background: black;
+    color: #34c94b;
+    border-radius: 20px;
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+    font-family: "Poppins", sans-serif;
+}

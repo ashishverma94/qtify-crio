@@ -1,0 +1,30 @@
+.section {
+    padding: 0 32px 32px;
+    background: #121212;
+}
+
+.sectionHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    margin-bottom: 18px;
+}
+
+.sectionHeader h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.sectionHeader p {
+    margin: 0;
+    color: #34c94b;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.cardsContainer {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
